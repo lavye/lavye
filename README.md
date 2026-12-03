@@ -1,16 +1,53 @@
-## Hi there 👋
+## Hi, I'm Saraswoti Shrestha 👋
 
-<!--
-**lavye/lavye** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BCSIT Student | Aspiring Cybersecurity & QA Professional
 
-Here are some ideas to get you started:
+I'm a Computer Science and Information Technology student interested in cybersecurity, vulnerability assessment, and software quality assurance.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring how applications work, identifying security weaknesses, testing functionality, and documenting findings through practical exercises.
+
+▫️ Areas of Interest
+
+- Web Application Security
+- Vulnerability Assessment & Penetration Testing (VAPT)
+- Manual Software Testing
+- Cross-Browser & Responsive Testing
+- Security Reconnaissance
+
+▫️ Tools & Technologies
+
+Cybersecurity
+
+- Kali Linux
+- Burp Suite
+- Nmap
+- DVWA
+
+Other Skills
+
+- Google Dorking
+- Manual QA Testing
+- HTML & CSS
+
+▫️ Featured Projects
+
+- DVWA Vulnerability Assessment
+- Google Dorking & Reconnaissance
+- QA Manual Testing
+- QUICKFix website 
+  
+▫️ Everyday Learning
+
+- Web Application Security
+- Network Scanning
+- Software Testing Methodologies
+- Cybersecurity Fundamentals
+- Digital Forensics
+
+📫 Connect With Me
+
+- GitHub: You're already here!
+- LinkedIn: https://www.linkedin.com/in/saraswotish?utm_source=share_via&utm_content=profile&utm_medium=member_android
+  
+Learning by doing, improving through practice.
+
