@@ -1,6 +1,6 @@
 ## Hi, I'm Saraswoti Shrestha 👋
 
-BCSIT Student | Aspiring Cybersecurity & QA Professional
+BCSIT Student | Frontend Developer & Cybersecurity Enthusiast | Building secure, responsive web experiences
 
 I'm a Computer Science and Information Technology student interested in cybersecurity, vulnerability assessment, and software quality assurance.
 
